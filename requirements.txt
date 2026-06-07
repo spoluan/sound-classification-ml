@@ -1,6 +1,8 @@
 scikit-learn
 librosa
-tensorflow
+tensorflow==2.18.0; platform_system == "Darwin" and platform_machine == "arm64"
+tensorflow; platform_system != "Darwin" or platform_machine != "arm64"
+tensorflow-metal==1.2.0; platform_system == "Darwin" and platform_machine == "arm64"
 pydot
 numpy
-pickle
+matplotlib
